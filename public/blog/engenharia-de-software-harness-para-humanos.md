@@ -97,3 +97,5 @@ O harness dos agentes é, em grande parte, **a engenharia de software reaplicada
 
 - ← Earlier
   [MCP: como ligar um assistente de IA aos seus dados e ferramentas](https://battisti.com.br/blog/mcp-model-context-protocol/)
+- Later →
+  [IMPA Tech e CEPEL abrem seleção para oito bolsas de mestrado e doutorado](https://battisti.com.br/blog/bolsas-impa-tech-cepel-2027/)

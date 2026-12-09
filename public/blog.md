@@ -8,6 +8,14 @@ url: https://battisti.com.br/blog/
 
 Notes and longer pieces, newest first.
 
+- 09 Dec 2026
+
+  ## [IMPA Tech e CEPEL abrem seleção para oito bolsas de mestrado e doutorado](https://battisti.com.br/blog/bolsas-impa-tech-cepel-2027/)
+
+  Quatro bolsas de mestrado e quatro de doutorado, de janeiro a dezembro de 2027, para atuar no IMPA Tech Rio e no Lab IMPACTA com desafios propostos pelo CEPEL. Inscrições até 13 de dezembro de 2026.
+
+  pt-BR [Read](https://battisti.com.br/blog/bolsas-impa-tech-cepel-2027/)
+
 - 26 Nov 2026
 
   ## [A engenharia de software é o harness dos seres humanos](https://battisti.com.br/blog/engenharia-de-software-harness-para-humanos/)

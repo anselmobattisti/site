@@ -4,12 +4,19 @@
   <subtitle>Publications, talks, research projects and blog posts.</subtitle>
   <link href="https://battisti.com.br/feed.xml" rel="self" />
   <link href="https://battisti.com.br/" />
-  <updated>2026-11-26T00:00:00.000Z</updated>
+  <updated>2026-12-09T00:00:00.000Z</updated>
   <id>https://battisti.com.br/</id>
   <author>
     <name>Anselmo Luiz Éden Battisti</name>
     <email>anselmo@battisti.com.br</email>
   </author>
+  <entry>
+    <title>IMPA Tech e CEPEL abrem seleção para oito bolsas de mestrado e doutorado</title>
+    <link href="https://battisti.com.br/blog/bolsas-impa-tech-cepel-2027/" />
+    <updated>2026-12-09T00:00:00.000Z</updated>
+    <id>https://battisti.com.br/blog/bolsas-impa-tech-cepel-2027/</id>
+    <summary>Quatro bolsas de mestrado e quatro de doutorado, de janeiro a dezembro de 2027, para atuar no IMPA Tech Rio e no Lab IMPACTA com desafios propostos pelo CEPEL. Inscrições até 13 de dezembro de 2026.</summary>
+  </entry>
   <entry>
     <title>A engenharia de software é o harness dos seres humanos</title>
     <link href="https://battisti.com.br/blog/engenharia-de-software-harness-para-humanos/" />
@@ -142,12 +149,5 @@
     <updated>2020-01-01T00:00:00.000Z</updated>
     <id>https://battisti.com.br/publication/publication5-ieeeaccess/</id>
     <summary>Com a proliferação do uso de câmeras e microfones na IoT, o gerenciamento de fluxos multimídia tornou-se um desafio. Aplicações que consomem dados discretos tipicamente virtualizam seus sensores na Cloud. Já as aplicações multimídia consomem dados contínuos, são sensíveis à latência e, com o aumento das capacidades de computação na borda da rede e por sua proximidade aos sensores multimídia, a borda tornou-se um local privilegiado para o gerenciamento de fluxos multimídia. Neste trabalho propomos V-PRISM, uma arquitetura para virtualizar sensores multimídia implantada na borda. Sua adoção reduz o consumo de recursos dos dispositivos e rede IoT, reduz o atraso fim-a-fim e aumenta o ROI para provedores de infraestrutura.</summary>
-  </entry>
-  <entry>
-    <title>A influência da inovatividade e do financiamento sobre o resultado em web startups brasileiras</title>
-    <link href="https://battisti.com.br/publication/publication3-p2p/" />
-    <updated>2018-09-01T00:00:00.000Z</updated>
-    <id>https://battisti.com.br/publication/publication3-p2p/</id>
-    <summary>A inovatividade e os resultados são cruciais para a sobrevivência das webs startups, empresas de base tecnológica. A obtenção de capital para o seu financiamento não é simples. Os mecanismos tradicionais de financiamento exigem garantias que raramente podem ser satisfeitas por estas organizações. Com isso, meios alternativos de financiamento surgiram para dar suporte as startups. Este trabalho visa investigar a relação existente entre a inovatividade, o financiamento e o resultado em startups. Esta pesquisa é correlacional-causal com corte transversal. A unidade de análise são startups brasileiras. Foi utilizado como instrumento de coleta de dados questionário estruturado. A análise dos dados foi quantitativa utilizando análise fatorial. Alguns resultados obtidos são que no Brasil as startups estruturam seu capital primeiramente pelo autofinanciamento, em seguida com os modelos alternativos e por fim utilizam o financiamento tradicionais, observou-se também que a inovatividade afeta positivamente a obtenção recursos que por sua vez influencia o resultado.</summary>
   </entry>
 </feed>
