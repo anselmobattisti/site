@@ -4,12 +4,19 @@
   <subtitle>Publications, talks, research projects and blog posts.</subtitle>
   <link href="https://battisti.com.br/feed.xml" rel="self" />
   <link href="https://battisti.com.br/" />
-  <updated>2026-12-09T00:00:00.000Z</updated>
+  <updated>2026-12-10T00:00:00.000Z</updated>
   <id>https://battisti.com.br/</id>
   <author>
     <name>Anselmo Luiz Éden Battisti</name>
     <email>anselmo@battisti.com.br</email>
   </author>
+  <entry>
+    <title>Egressos do MídiaCom: Histórias de Sucesso</title>
+    <link href="https://battisti.com.br/talks/2026-egressos-do-midiacom/" />
+    <updated>2026-12-10T00:00:00.000Z</updated>
+    <id>https://battisti.com.br/talks/2026-egressos-do-midiacom/</id>
+    <summary>Painel com egressos do Laboratório MídiaCom da UFF no WMC 2026, o workshop anual que comemora o aniversário do laboratório, fundado em outubro de 2003.</summary>
+  </entry>
   <entry>
     <title>IMPA Tech e CEPEL abrem seleção para oito bolsas de mestrado e doutorado</title>
     <link href="https://battisti.com.br/blog/bolsas-impa-tech-cepel-2027/" />
@@ -142,12 +149,5 @@
     <updated>2020-01-01T00:00:00.000Z</updated>
     <id>https://battisti.com.br/publication/publication4-wfiot/</id>
     <summary>Multimedia sensors have recently become a major data source, giving rise to the Internet of Multimedia Things. Since multimedia applications are usually latency-sensitive, data processing in the cloud is not always effective. A strategy to minimize delay is to process the streams closer to the data sources, exploiting the resources at the edge of the network. We propose V-PRISM, an architecture to virtualize multimedia sensors with components deployed and executed at the edge tier. V-PRISM can reduce the resource consumption of IoT devices, the network traffic, and the end-to-end delay while increasing the ROI (Return On Investment) for infrastructure providers.</summary>
-  </entry>
-  <entry>
-    <title>Uma Proposta de Arquitetura para Virtualização de Sensores Multimídia na Borda da Rede</title>
-    <link href="https://battisti.com.br/publication/publication5-ieeeaccess/" />
-    <updated>2020-01-01T00:00:00.000Z</updated>
-    <id>https://battisti.com.br/publication/publication5-ieeeaccess/</id>
-    <summary>Com a proliferação do uso de câmeras e microfones na IoT, o gerenciamento de fluxos multimídia tornou-se um desafio. Aplicações que consomem dados discretos tipicamente virtualizam seus sensores na Cloud. Já as aplicações multimídia consomem dados contínuos, são sensíveis à latência e, com o aumento das capacidades de computação na borda da rede e por sua proximidade aos sensores multimídia, a borda tornou-se um local privilegiado para o gerenciamento de fluxos multimídia. Neste trabalho propomos V-PRISM, uma arquitetura para virtualizar sensores multimídia implantada na borda. Sua adoção reduz o consumo de recursos dos dispositivos e rede IoT, reduz o atraso fim-a-fim e aumenta o ROI para provedores de infraestrutura.</summary>
   </entry>
 </feed>

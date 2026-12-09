@@ -22,3 +22,6 @@ Durante décadas, nos afastamos da rigidez do modelo Cascata e abraçamos o Ági
 
 - [1 - Slides PDF · 2.7 MB](https://battisti.com.br/talks/2026-paradoxo-da-ia-cascata/palestra.pdf)
 - [2 - Página do Evento PDF · 1.8 MB](https://battisti.com.br/talks/2026-paradoxo-da-ia-cascata/pagina_do_evento.pdf)
+
+- Later →
+  [Egressos do MídiaCom: Histórias de Sucesso](https://battisti.com.br/talks/2026-egressos-do-midiacom/)

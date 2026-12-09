@@ -49,6 +49,7 @@ Every page of the site has a Markdown version with the content only: replace the
 
 ## Talks
 
+- [Egressos do MídiaCom: Histórias de Sucesso](https://battisti.com.br/talks/2026-egressos-do-midiacom/): WMC 2026, Workshop do Laboratório MídiaCom · UFF, Niterói/RJ, Brasil, 10 December 2026.
 - [O Paradoxo da IA: O retorno ao modelo Cascata na era do código gerado](https://battisti.com.br/talks/2026-paradoxo-da-ia-cascata/): XII SIMMA · UFF Volta Redonda/RJ, Brasil, 16 September 2026.
 - [All talks](https://battisti.com.br/talks/)
 
