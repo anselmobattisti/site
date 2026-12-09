@@ -27,7 +27,7 @@ Painel no **WMC 2026**, em **10 de dezembro de 2026, das 16h20 às 17h50**, no A
 
 ## Documents
 
-- [Slides PDF · 1.2 MB](https://battisti.com.br/talks/2026-egressos-do-midiacom/palestra.pdf)
+- [Slides PDF · 1.1 MB](https://battisti.com.br/talks/2026-egressos-do-midiacom/palestra.pdf)
 
 - ← Earlier
   [O Paradoxo da IA: O retorno ao modelo Cascata na era do código gerado](https://battisti.com.br/talks/2026-paradoxo-da-ia-cascata/)
