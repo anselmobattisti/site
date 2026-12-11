@@ -16,3 +16,11 @@ UFF (Campus da Praia Vermelha, Niterói/RJ).
   Bastos.
 
 [Programação do WMC 2026](https://www.midiacom-uff.com.br/wmc2026/#programacao)
+
+## Fotos
+
+![Abertura do painel no auditório do Instituto de Computação da UFF: a mediadora, de pé, apresenta o painel, com os cinco convidados sentados à mesa e o slide "O que podemos aprender com quem já trilhou esse caminho?" nos telões.](./2026-egressos-do-midiacom/painel-abertura.jpg)
+
+![A apresentação de Anselmo Battisti, com o slide "Onde estou hoje" no telão, ao lado da mesa do painel.](./2026-egressos-do-midiacom/painel-onde-estou-hoje.jpg)
+
+![Foto do grupo do painel, com a mediadora e os cinco convidados em pé diante da mesa, com os telões do WMC 2026 ao fundo.](./2026-egressos-do-midiacom/painel-foto-do-grupo.jpg)
