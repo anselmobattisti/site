@@ -25,6 +25,14 @@ Painel no **WMC 2026**, em **10 de dezembro de 2026, das 16h20 às 17h50**, no A
 
 [Programação do WMC 2026](https://www.midiacom-uff.com.br/wmc2026/#programacao)
 
+## Fotos
+
+![Abertura do painel no auditório do Instituto de Computação da UFF: a mediadora, de pé, apresenta o painel, com os cinco convidados sentados à mesa e o slide "O que podemos aprender com quem já trilhou esse caminho?" nos telões.](https://battisti.com.br/_astro/painel-abertura.B580QTLq_1aqJ7J.webp)
+
+![A apresentação de Anselmo Battisti, com o slide "Onde estou hoje" no telão, ao lado da mesa do painel.](https://battisti.com.br/_astro/painel-onde-estou-hoje.D1VMdaIP_Z5Bwa1.webp)
+
+![Foto do grupo do painel, com a mediadora e os cinco convidados em pé diante da mesa, com os telões do WMC 2026 ao fundo.](https://battisti.com.br/_astro/painel-foto-do-grupo.BaZLD82f_Z1TyVrQ.webp)
+
 ## Documents
 
 - [Slides PDF · 1.1 MB](https://battisti.com.br/talks/2026-egressos-do-midiacom/palestra.pdf)
